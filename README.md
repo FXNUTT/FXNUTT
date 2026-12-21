@@ -1,11 +1,12 @@
 <p align="center">
-  <img src="banner.svg" width="100%" alt="ZEMBAE, Nuttanicha Settakarnsuk, IT Support" />
+  <img src="https://readme-typing-svg.demolab.com?font=Mali&weight=600&size=30&duration=2500&pause=900&color=EE8FAB&center=true&vCenter=true&width=640&height=60&lines=%F0%9F%8E%80%20Hi%21%20I%20am%20ZEMBAE%20%F0%9F%8D%BC;%F0%9F%A7%B8%20Nuttanicha%20Settakarnsuk;%F0%9F%8E%A7%20Help%20Desk%20/%20IT%20Support;%F0%9F%8C%B1%20First%20Jobber%2C%20open%20to%20work%20%F0%9F%92%8C" alt="Hi! I am ZEMBAE, Help Desk / IT Support, open to work" />
 </p>
 
-<h3 align="center">🎀 Hi! My name is Nuttanicha Settakarnsuk 🍼</h3>
+<h3 align="center"><img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="28" alt="👋" /> My name is Nuttanicha Settakarnsuk</h3>
 <p align="center">🧸 Call me <b>FOZEMBAE</b> · Computer Engineering 🧸</p>
+<p align="center"><img src="https://komarev.com/ghpvc/?username=FXNUTT&label=visitors&color=ee8fab&style=for-the-badge" alt="Profile visitors" /></p>
 
-<p align="center"><img src="divider.svg" width="100%" alt="" /></p>
+<p align="center">🎀 ･ ｡ﾟ☆ 🍓 ☆ﾟ｡ ･ 🎀</p>
 
 <h3 align="center">🧸 About Me</h3>
 <p align="center">
@@ -14,7 +15,10 @@
   💌 Open to work. Feel free to reach out!
 </p>
 
-<h3 align="center">🎧 Experience</h3>
+<details open>
+<summary><b>🎧 Experience (click me!)</b></summary>
+<br />
+
 <p align="center"><b>Help Desk / IT Support Intern</b> · OnDemand, Bangkok</p>
 
 - 🛠️ Provided technical support and handled IT tasks
@@ -22,14 +26,20 @@
 - 💻 Installed and configured the NAV client on new machines
 - 🔤 Troubleshot Thai font rendering issues in report layouts
 
-<h3 align="center">🧁 Projects</h3>
+</details>
+
+<details>
+<summary><b>🧁 Projects (click me!)</b></summary>
+<br />
 
 - 🏠 **Dormitory management app** (React) with AI roommate matching and room transfer requests
 - 🪪 **Exam identity verification** mobile web app using AI face comparison
 - ⭐ **Customer review widget** with a Firebase Firestore backend
 - 🤖 **Discord bot** (Python, discord.py) with slash commands
 
-<p align="center"><img src="divider.svg" width="100%" alt="" /></p>
+</details>
+
+<p align="center">🎀 ･ ｡ﾟ☆ 🍓 ☆ﾟ｡ ･ 🎀</p>
 
 <h3 align="center">🍓 Skills</h3>
 <p align="center">
@@ -39,7 +49,7 @@
   <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/googlecloud-colored.svg" width="44" height="44" alt="Google Cloud" />&nbsp;&nbsp;
 </p>
 
-<p align="center"><img src="divider.svg" width="100%" alt="" /></p>
+<p align="center">🎀 ･ ｡ﾟ☆ 🍓 ☆ﾟ｡ ･ 🎀</p>
 
 <h3 align="center">💌 Socials</h3>
 <p align="center">
@@ -52,7 +62,7 @@
   <a href="https://www.threads.net/@im.focus04"><img src="https://img.shields.io/badge/Threads-f9c6d3?style=for-the-badge&logo=threads&logoColor=7a5446" alt="Threads" /></a>
 </p>
 
-<p align="center"><img src="divider.svg" width="100%" alt="" /></p>
+<p align="center">🎀 ･ ｡ﾟ☆ 🍓 ☆ﾟ｡ ･ 🎀</p>
 
 <h3 align="center">🌷 My GitHub Stats</h3>
 <p align="center">
