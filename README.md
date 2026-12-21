@@ -1,29 +1,36 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif)My name is Nuttanicha Settakarnsuk
-===============================================================================================================================================
-
-Network Engineering
--------------------
-
-* ⚡  Call me FOZEMBAE
-
-<a href="https://www.x.com/FiS87E8mECQDj2z" target="_blank" rel="noreferrer"><img
-src="https://img.shields.io/twitter/follow/FiS87E8mECQDj2z?logo=twitter&style=for-the-badge&color=ec4899&labelColor=ffffff"
-/></a>
-
-### Skills
-
-
-<p align="left">
-<a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" width="36" height="36" alt="C++" /></a><a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" /></a><a href="https://www.adobe.com/uk/products/photoshop.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/photoshop-colored.svg" width="36" height="36" alt="Photoshop" /></a><a href="https://cloud.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/googlecloud-colored.svg" width="36" height="36" alt="Google Cloud" /></a>
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="ZEMBAE, Nuttanicha Settakarnsuk, Network Engineering" />
 </p>
 
+<h3 align="center">🎀 Hi! My name is Nuttanicha Settakarnsuk 🍼</h3>
+<p align="center">🧸 Call me <b>FOZEMBAE</b> · Network Engineering 🧸</p>
 
-### Socials
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
-<p align="left"> <a href="https://www.behance.com/?client_id=BehanceWebSusi1&scope=AdobeID,openid,gnav,sao.cce_private,creative_cloud,creative_sdk,be.pro2.external_client,additional_info.rolesstate={"ac":"behance.net","csrf":"44b1ba07-e562-4736-9354-269c77445298","timestamp":"1698388366944","jslibver":"v2-v0.38.0-17-g633319d","nonce":"3858224260157329"}&" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="undefined" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/behance.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/behance.svg" width="32" height="32" /> </picture> </a> <a href="https://discord.com/users/fokhusmuska" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="undefined" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" width="32" height="32" /> </picture> </a> <a href="https://www.facebook.com/nuttanicha.settakarnsuk.3" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/facebook.svg" width="32" height="32" /> </picture> </a> <a href="https://www.github.com/FXNUTT" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a> <a href="http://www.instagram.com/im.focus04/" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="undefined" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" width="32" height="32" /> </picture> </a> <a href="https://www.x.com/FiS87E8mECQDj2z" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" width="32" height="32" /> </picture> </a> <a href="https://www.youtube.com/@channel/UCitmtEmLnHfoe4Z1d8B_uhA" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="undefined" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/youtube.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/youtube.svg" width="32" height="32" /> </picture> </a> <a href="https://www.threads.net/@im.focus04" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/threads-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/threads.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/threads.svg" width="32" height="32" /> </picture> </a></p>
+<h3 align="center">🍓 Skills</h3>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" width="44" height="44" alt="C++" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="44" height="44" alt="Python" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/photoshop-colored.svg" width="44" height="44" alt="Photoshop" />&nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/googlecloud-colored.svg" width="44" height="44" alt="Google Cloud" />&nbsp;&nbsp;
+</p>
 
-### Badges
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
-<b>My GitHub Stats</b>
+<h3 align="center">💌 Socials</h3>
+<p align="center">
+  <a href="https://discord.com/users/fokhusmuska"><img src="https://img.shields.io/badge/Discord-bfe0f2?style=for-the-badge&logo=discord&logoColor=7a5446" alt="Discord" /></a>
+  <a href="https://www.facebook.com/nuttanicha.settakarnsuk.3"><img src="https://img.shields.io/badge/Facebook-f9c6d3?style=for-the-badge&logo=facebook&logoColor=7a5446" alt="Facebook" /></a>
+  <a href="https://github.com/FXNUTT"><img src="https://img.shields.io/badge/GitHub-fde8c8?style=for-the-badge&logo=github&logoColor=7a5446" alt="GitHub" /></a>
+  <a href="https://www.instagram.com/im.focus04/"><img src="https://img.shields.io/badge/Instagram-f9c6d3?style=for-the-badge&logo=instagram&logoColor=7a5446" alt="Instagram" /></a>
+  <a href="https://x.com/FiS87E8mECQDj2z"><img src="https://img.shields.io/badge/X-bfe0f2?style=for-the-badge&logo=x&logoColor=7a5446" alt="X" /></a>
+  <a href="https://www.youtube.com/channel/UCitmtEmLnHfoe4Z1d8B_uhA"><img src="https://img.shields.io/badge/YouTube-fde8c8?style=for-the-badge&logo=youtube&logoColor=7a5446" alt="YouTube" /></a>
+  <a href="https://www.threads.net/@im.focus04"><img src="https://img.shields.io/badge/Threads-f9c6d3?style=for-the-badge&logo=threads&logoColor=7a5446" alt="Threads" /></a>
+</p>
 
-<a href="http://www.github.com/FXNUTT"><img src="https://github-readme-stats.vercel.app/api?username=FXNUTT&show_icons=true&hide=&count_private=true&title_color=facc15&text_color=000000&icon_color=ec4899&bg_color=ffffff&hide_border=true&show_icons=true" alt="FXNUTT's GitHub stats" /></a>
+<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
+
+<h3 align="center">🌷 My GitHub Stats</h3>
+<p align="center">
+  <a href="https://github.com/FXNUTT"><img src="https://github-readme-stats.vercel.app/api?username=FXNUTT&show_icons=true&count_private=true&title_color=c4607f&text_color=7a5446&icon_color=ee8fab&ring_color=ee8fab&bg_color=fff6ec&border_color=f9c6d3&border_radius=24" alt="FXNUTT GitHub stats" /></a>
+</p>
