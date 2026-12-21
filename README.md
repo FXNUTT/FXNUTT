@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="banner.svg" width="100%" alt="ZEMBAE, Nuttanicha Settakarnsuk, Network Engineering" />
+  <img src="banner.svg" width="100%" alt="ZEMBAE, Nuttanicha Settakarnsuk, IT Support" />
 </p>
 
 <h3 align="center">🎀 Hi! My name is Nuttanicha Settakarnsuk 🍼</h3>
-<p align="center">🧸 Call me <b>FOZEMBAE</b> · Network Engineering 🧸</p>
+<p align="center">🧸 Call me <b>FOZEMBAE</b> · Computer Engineering 🧸</p>
 
 <p align="center"><img src="divider.svg" width="100%" alt="" /></p>
 
@@ -13,6 +13,21 @@
   🌱 <b>First Jobber</b>, currently looking for my first full-time job<br />
   💌 Open to work. Feel free to reach out!
 </p>
+
+<h3 align="center">🎧 Experience</h3>
+<p align="center"><b>Help Desk / IT Support Intern</b> · OnDemand, Bangkok</p>
+
+- 🛠️ Provided technical support and handled IT tasks
+- 🗂️ Administered Microsoft Dynamics NAV 2017 (ERP)
+- 💻 Installed and configured the NAV client on new machines
+- 🔤 Troubleshot Thai font rendering issues in report layouts
+
+<h3 align="center">🧁 Projects</h3>
+
+- 🏠 **Dormitory management app** (React) with AI roommate matching and room transfer requests
+- 🪪 **Exam identity verification** mobile web app using AI face comparison
+- ⭐ **Customer review widget** with a Firebase Firestore backend
+- 🤖 **Discord bot** (Python, discord.py) with slash commands
 
 <p align="center"><img src="divider.svg" width="100%" alt="" /></p>
 
