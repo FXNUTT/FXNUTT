@@ -6,7 +6,7 @@
 <p align="center">🧸 Call me <b>FOZEMBAE</b> · Computer Engineering 🧸</p>
 <p align="center"><img src="https://komarev.com/ghpvc/?username=FXNUTT&label=visitors&color=ee8fab&style=for-the-badge" alt="Profile visitors" /></p>
 
-<p align="center">🎀 ･ ｡ﾟ☆ 🍓 ☆ﾟ｡ ･ 🎀</p>
+<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Mali&size=22&duration=3000&pause=600&color=EE8FAB&center=true&vCenter=true&width=600&height=40&lines=%F0%9F%8E%80%20%E2%99%A1%20%F0%9F%A7%B8%20%E2%99%A1%20%F0%9F%8D%BC%20%E2%99%A1%20%F0%9F%A7%B8%20%E2%99%A1%20%F0%9F%8E%80;%F0%9F%8D%93%20%E2%99%A1%20%F0%9F%8C%B7%20%E2%99%A1%20%F0%9F%92%8C%20%E2%99%A1%20%F0%9F%8C%B7%20%E2%99%A1%20%F0%9F%8D%93" alt="♡ ♡ ♡" /></p>
 
 <h3 align="center">🧸 About Me</h3>
 <p align="center">
